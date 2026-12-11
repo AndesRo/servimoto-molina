@@ -1,0 +1,56 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import { business, fullAddress } from './src/data/business.js'
+
+// Genera el JSON-LD (Schema.org) a partir de src/data/business.js, así los datos nunca se desincronizan.
+function schemaPlugin() {
+  return {
+    name: 'inject-schema-org',
+    transformIndexHtml(html) {
+      const sameAs = Object.values(business.social).filter(Boolean)
+      const schema = {
+        '@context': 'https://schema.org',
+        '@type': 'AutoRepair',
+        name: business.name,
+        description:
+          'Taller de motocicletas en Molina, Región del Maule. Reparación, mantención, repuestos, accesorios y diagnóstico de fallas eléctricas.',
+        telephone: business.whatsapp.tel,
+        email: business.email,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: business.address.street,
+          addressLocality: business.address.city,
+          addressRegion: business.address.region,
+          addressCountry: business.address.countryCode,
+        },
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+            opens: '09:30',
+            closes: '19:00',
+          },
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: 'Saturday',
+            opens: '09:30',
+            closes: '14:30',
+          },
+        ],
+        ...(sameAs.length ? { sameAs } : {}),
+      }
+      return html.replace(
+        '<!--SCHEMA-->',
+        `<script type="application/ld+json">${JSON.stringify(schema)}</script>`,
+      )
+    },
+  }
+}
+
+export default defineConfig({
+  plugins: [react(), schemaPlugin()],
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+  },
+})
