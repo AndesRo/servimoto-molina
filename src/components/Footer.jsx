@@ -1,7 +1,7 @@
 import { Instagram, Facebook, MapPin, MessageCircle, Mail } from 'lucide-react'
-import Logo from './Logo'
 import { business, fullAddress, navLinks, whatsappUrl, emailUrl, mapsUrl } from '../data/business'
 import { services } from '../data/services'
+import Logo from './Logo'
 
 export default function Footer() {
   const { instagram, facebook } = business.social
@@ -14,7 +14,7 @@ export default function Footer() {
           <Logo variant="dark" />
           <p>
             Taller de motocicletas en Molina. Reparación, mantención, repuestos, accesorios y
-            diagnóstico de fallas eléctricas.
+            diagnóstico de fallas.
           </p>
           {(instagram || facebook) && (
             <div className="footer__social">

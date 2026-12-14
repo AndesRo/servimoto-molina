@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
-import { Menu, X, MessageCircle } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import Logo from './Logo'
-import { navLinks, whatsappUrl, business } from '../data/business'
+import { navLinks } from '../data/business'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -17,11 +17,14 @@ export default function Navbar() {
 
   useEffect(() => {
     if (!('IntersectionObserver' in window)) return
-    const sections = navLinks.map((l) => document.getElementById(l.id)).filter(Boolean)
+    // 'preguntas' no está en el menú: se observa solo para quitar el resaltado de la sección anterior.
+    const sections = [...navLinks.map((l) => l.id), 'preguntas']
+      .map((id) => document.getElementById(id))
+      .filter(Boolean)
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
-          if (e.isIntersecting) setActive(e.target.id)
+          if (e.isIntersecting) setActive(e.target.id === 'preguntas' ? '' : e.target.id)
         })
       },
       { rootMargin: '-45% 0px -50% 0px', threshold: 0 },
@@ -68,16 +71,15 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <a
-            className="btn btn--primary navbar__cta"
-            href={whatsappUrl(business.messages.general)}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={close}
-          >
-            <MessageCircle size={18} aria-hidden="true" />
-            Consultar por WhatsApp
-          </a>
+          <div className="navbar__dealer">
+            <span className="navbar__dealer-title">Distribuidor autorizado</span>
+            <img
+              src="/images/imoto.png"
+              alt="IMOTO, distribuidor autorizado"
+              width="423"
+              height="140"
+            />
+          </div>
         </nav>
 
         <button

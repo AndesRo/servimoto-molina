@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { business, fullAddress } from './src/data/business.js'
+import { business } from './src/data/business.js'
+import { faq } from './src/data/faq.js'
 
 // Genera el JSON-LD (Schema.org) a partir de src/data/business.js, así los datos nunca se desincronizan.
 function schemaPlugin() {
@@ -39,9 +40,20 @@ function schemaPlugin() {
         ],
         ...(sameAs.length ? { sameAs } : {}),
       }
+      const faqSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faq.map((q) => ({
+          '@type': 'Question',
+          name: q.question,
+          acceptedAnswer: { '@type': 'Answer', text: q.answer },
+        })),
+      }
       return html.replace(
         '<!--SCHEMA-->',
-        `<script type="application/ld+json">${JSON.stringify(schema)}</script>`,
+        [schema, faqSchema]
+          .map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`)
+          .join('\n    '),
       )
     },
   }

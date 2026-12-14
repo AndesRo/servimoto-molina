@@ -1,5 +1,13 @@
 import { MessageCircle, Mail, MapPin, Clock } from 'lucide-react'
-import { business, fullAddress, mapsUrl, emailUrl, whatsappUrl } from '../data/business'
+import {
+  business,
+  fullAddress,
+  mapsUrl,
+  emailUrl,
+  whatsappUrl,
+} from '../data/business'
+import OpenStatus from './OpenStatus'
+import Storefront from './Storefront'
 
 export default function Contact() {
   return (
@@ -60,6 +68,7 @@ export default function Contact() {
             <Clock className="contact__icon" size={36} aria-hidden="true" />
             <div className="contact__info">
               <h3>Horarios de atención</h3>
+              <OpenStatus />
               <dl className="hours">
                 {business.hours.map((h) => (
                   <div key={h.days} className={h.closed ? 'is-closed' : ''}>
@@ -72,6 +81,8 @@ export default function Contact() {
           </li>
         </ul>
       </div>
+
+      <Storefront />
     </section>
   )
 }

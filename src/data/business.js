@@ -6,7 +6,7 @@ export const business = {
   tagline: 'TU MOTO EN BUENAS MANOS',
   badge: 'Servicio especializado en motocicletas',
   description:
-    'Reparación, mantención, repuestos y soluciones eléctricas para tu motocicleta en Molina.',
+    'Reparación, mantención, repuestos y soluciones integrales para tu motocicleta.',
   descriptionExtra:
     'Atención cercana y soluciones para los motociclistas de Molina y sus alrededores.',
   address: {
@@ -43,9 +43,27 @@ export const business = {
   },
 }
 
+// Horario en formato numérico para el indicador "Abierto ahora" (0 = domingo ... 6 = sábado, hora de Chile).
+// Debe coincidir con "hours". null = cerrado todo el día.
+export const TIMEZONE = 'America/Santiago'
+export const schedule = {
+  0: null,
+  1: ['09:30', '19:00'],
+  2: ['09:30', '19:00'],
+  3: ['09:30', '19:00'],
+  4: ['09:30', '19:00'],
+  5: ['09:30', '19:00'],
+  6: ['09:30', '14:30'],
+}
+
 export const fullAddress = `${business.address.street}, ${business.address.city}, ${business.address.region}, ${business.address.country}`
 
 export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`
+
+// Mapa incrustado y ruta: se generan solo con la dirección (sin coordenadas ni ficha comercial inventadas).
+export const mapsEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(fullAddress)}&z=16&output=embed`
+
+export const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`
 
 export const emailUrl = `mailto:${business.email}`
 

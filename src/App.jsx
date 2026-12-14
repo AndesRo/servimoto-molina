@@ -1,9 +1,11 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import BrandsStrip from './components/BrandsStrip'
 import Services from './components/Services'
 import Products from './components/Products'
 import About from './components/About'
 import Gallery from './components/Gallery'
+import Faq from './components/Faq'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
@@ -18,10 +20,12 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <BrandsStrip />
         <Services />
         <Products />
         <About />
         <Gallery />
+        <Faq />
         <Contact />
       </main>
       <Footer />

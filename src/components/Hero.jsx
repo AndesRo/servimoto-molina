@@ -1,6 +1,7 @@
 import { MessageCircle, ArrowDown } from 'lucide-react'
 import { business, whatsappUrl } from '../data/business'
 import { usePrefersReducedMotion } from '../hooks'
+import OpenStatus from './OpenStatus'
 
 export default function Hero() {
   const reduced = usePrefersReducedMotion()
@@ -9,7 +10,7 @@ export default function Hero() {
     <section id="inicio" className="hero" aria-labelledby="hero-title">
       <div className="hero__media" aria-hidden="true">
         {reduced ? (
-          <img className="hero__poster" src="/images/hero-poster.webp" alt="" width="1280" height="720" fetchpriority="high" />
+          <img className="hero__poster" src="/images/principal.jpg" alt="" width="1280" height="720" fetchpriority="high" />
         ) : (
           <video
             className="hero__video"
@@ -21,7 +22,7 @@ export default function Hero() {
             poster="/images/hero-poster.webp"
             tabIndex={-1}
           >
-            <source src="/videos/hero-loop.mp4" type="video/mp4" />
+            <source src="/videos/video 2.mp4" type="video/mp4" />
             <source src="/videos/hero-loop.webm" type="video/webm" />
           </video>
         )}
@@ -51,6 +52,7 @@ export default function Hero() {
             Contactar por WhatsApp
           </a>
         </div>
+        <OpenStatus className="open-status--hero" />
       </div>
       <div className="hero__stripe" aria-hidden="true" />
     </section>

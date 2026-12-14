@@ -9,7 +9,7 @@ export const services = [
     description: 'Soluciones para problemas mecánicos y reparaciones de motocicletas.',
     message: business.messages.repair,
     icon: Wrench,
-    image: '/images/reparacion.webp',
+    image: '/images/rep.png',
     alt: 'Ilustración referencial de engranajes metálicos en tonos naranjo y amarillo',
   },
   {
@@ -20,7 +20,7 @@ export const services = [
       'Servicios de mantenimiento para ayudar a conservar tu motocicleta en buenas condiciones.',
     message: business.messages.maintenance,
     icon: Settings,
-    image: '/images/mantencion.webp',
+    image: '/images/mantencion.jpg',
     alt: 'Ilustración referencial de una rueda de motocicleta y una gota de aceite',
   },
   {
@@ -31,7 +31,7 @@ export const services = [
       'Repuestos para motocicletas. Consulta por disponibilidad directamente en nuestro local.',
     message: business.messages.parts,
     icon: Cog,
-    image: '/images/repuestos.webp',
+    image: '/images/repuestos.jpg',
     alt: 'Ilustración referencial de un piñón, un disco de freno y eslabones de cadena',
   },
   {
@@ -41,7 +41,7 @@ export const services = [
     description: 'Accesorios y complementos para motociclistas.',
     message: business.messages.accessories,
     icon: ShoppingBag,
-    image: '/images/accesorios.webp',
+    image: '/images/accesorios.jpg',
     alt: 'Ilustración referencial de un casco de motociclista',
   },
   {
@@ -51,7 +51,7 @@ export const services = [
     description: 'Revisión y detección de problemas eléctricos en motocicletas.',
     message: business.messages.electrical,
     icon: Zap,
-    image: '/images/electrico.webp',
+    image: '/images/electricidad.jpg',
     alt: 'Ilustración referencial de un rayo, una batería y cableado',
   },
 ]

@@ -15,7 +15,7 @@ export default function Gallery() {
             <span>GALERÍA</span>
           </h2>
           <p className="gallery__note">
-            Imágenes referenciales. Pronto, fotografías reales del taller.
+
           </p>
         </header>
       </div>
