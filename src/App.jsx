@@ -4,6 +4,7 @@ import BrandsStrip from './components/BrandsStrip'
 import Services from './components/Services'
 import Products from './components/Products'
 import About from './components/About'
+import BikeParts from './components/BikeParts'
 import Gallery from './components/Gallery'
 import Faq from './components/Faq'
 import Contact from './components/Contact'
@@ -24,6 +25,7 @@ export default function App() {
         <Services />
         <Products />
         <About />
+        <BikeParts />
         <Gallery />
         <Faq />
         <Contact />

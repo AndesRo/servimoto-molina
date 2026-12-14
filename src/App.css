@@ -1494,3 +1494,245 @@
     top: calc(var(--nav-h) + 2rem);
   }
 }
+
+/* ---------- Conoce tu moto (partes y fallas) ---------- */
+.bike {
+  background: var(--carbon);
+}
+
+.bike__lead {
+  margin: 1.25rem 0 0;
+  max-width: 36rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.bike__head {
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.bike__layout {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.bike__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.bike__note {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.bike-part {
+  transition: filter 0.25s;
+}
+
+.bike-part.is-active {
+  filter: drop-shadow(0 0 7px rgba(230, 226, 106, 0.95)) drop-shadow(0 0 2px rgba(230, 226, 106, 0.9));
+}
+
+.bike-spot {
+  cursor: pointer;
+  outline: none;
+}
+
+.bike-spot__dot {
+  fill: var(--orange);
+  stroke: var(--black);
+  stroke-width: 3;
+  transition: fill 0.2s;
+}
+
+.bike-spot__num {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 16px;
+  fill: var(--black);
+  pointer-events: none;
+}
+
+.bike-spot__pulse {
+  fill: none;
+  stroke: var(--orange);
+  stroke-width: 2;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bike-pulse 2.2s ease-out infinite;
+}
+
+.bike-spot.is-active .bike-spot__dot {
+  fill: var(--yellow);
+}
+
+.bike-spot.is-active .bike-spot__pulse {
+  stroke: var(--yellow);
+}
+
+.bike-spot:hover .bike-spot__dot {
+  fill: var(--yellow);
+}
+
+.bike-spot:focus-visible .bike-spot__dot {
+  stroke: var(--white);
+  stroke-width: 4;
+}
+
+@keyframes bike-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bike-spot__pulse {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+.bike__list {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 2px solid var(--yellow);
+}
+
+.bike__tab {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.7rem 0.25rem;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line-dark);
+  color: rgba(255, 255, 255, 0.8);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.bike__tab-n {
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: var(--orange);
+  letter-spacing: 0.06em;
+}
+
+.bike__tab:hover {
+  color: var(--white);
+}
+
+.bike__tab.is-active {
+  color: var(--yellow);
+  border-bottom-color: var(--yellow);
+}
+
+.bike__detail {
+  position: relative;
+}
+
+.bike__detail-n {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(3.5rem, 9vw, 6rem);
+  line-height: 0.9;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--orange);
+}
+
+.bike__detail h3 {
+  margin: 0.4rem 0 0.75rem;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.bike__does {
+  margin: 0 0 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.bike__detail h4 {
+  margin: 0;
+  padding-bottom: 0.5rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--orange);
+  border-bottom: 2px solid var(--orange);
+}
+
+.bike__issues {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.bike__issues li {
+  padding: 0.6rem 0 0.6rem 1.4rem;
+  border-bottom: 1px solid var(--line-dark);
+  position: relative;
+  font-size: 0.98rem;
+}
+
+.bike__issues li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.1rem;
+  width: 0.7rem;
+  height: 3px;
+  background: var(--yellow);
+}
+
+.bike__disclaimer {
+  margin: 0 0 1.5rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+@media (min-width: 560px) {
+  .bike__list {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .bike__layout {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .bike__side {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bike__list {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 2.5rem;
+  }
+
+  .bike__visual {
+    position: sticky;
+    top: calc(var(--nav-h) + 1.5rem);
+  }
+}
