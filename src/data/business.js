@@ -6,7 +6,7 @@ export const business = {
   tagline: 'TU MOTO EN BUENAS MANOS',
   badge: 'Servicio especializado en motocicletas',
   description:
-    'Reparación, mantención, repuestos y soluciones integrales para tu motocicleta.',
+    'Taller de reparación, mantención, repuestos y soluciones integrales para tu motocicleta.',
   descriptionExtra:
     'Atención cercana y soluciones para los motociclistas de Molina y sus alrededores.',
   address: {

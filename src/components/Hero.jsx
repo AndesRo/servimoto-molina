@@ -10,7 +10,7 @@ export default function Hero() {
     <section id="inicio" className="hero" aria-labelledby="hero-title">
       <div className="hero__media" aria-hidden="true">
         {reduced ? (
-          <img className="hero__poster" src="/images/principal.jpg" alt="" width="1280" height="720" fetchpriority="high" />
+          <img className="hero__poster" src="/images/principal.jpeg" alt="" width="1280" height="720" fetchpriority="high" />
         ) : (
           <video
             className="hero__video"
