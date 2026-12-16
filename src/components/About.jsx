@@ -20,7 +20,7 @@ export default function About() {
         </div>
         <div className="about__image" data-reveal>
           <img
-            src="/images/about.jpeg"
+            src="/images/principal.jpeg"
             alt="Ilustración referencial de una motocicleta sobre fondo oscuro con detalles naranjos"
             loading="lazy"
             width="1200"
