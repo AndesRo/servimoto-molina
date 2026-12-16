@@ -8,8 +8,8 @@ export default function Logo({ variant = 'dark', className = '' }) {
       className={`logo ${className}`}
       src={dark ? '/images/logo 2.png' : '/images/logo-servimoto.png'}
       alt="SERVIMOTO MOLINA"
-      width="683"
-      height="560"
+      width="620"
+      height="620"
       decoding="async"
     />
   )

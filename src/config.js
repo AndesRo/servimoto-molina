@@ -3,7 +3,7 @@
 // Edita aquí los datos del negocio, horarios y redes sociales.
 // ============================================================
 
-export const SITE_URL = '' // Ej.: 'https://servimotomolina.cl' (úsalo al conectar el dominio propio)
+export const SITE_URL = 'https://servimoto-molina.pages.dev' // Ej.: 'https://servimotomolina.cl' (úsalo al conectar el dominio propio)
 
 export const business = {
   name: 'SERVIMOTO MOLINA',

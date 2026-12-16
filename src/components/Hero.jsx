@@ -22,7 +22,7 @@ export default function Hero() {
             poster="/images/hero-poster.webp"
             tabIndex={-1}
           >
-            <source src="/videos/video 2.mp4" type="video/mp4" />
+            <source src="/videos/moto-loop.mp4" type="video/mp4" />
             <source src="/videos/hero-loop.webm" type="video/webm" />
           </video>
         )}
@@ -30,7 +30,6 @@ export default function Hero() {
       </div>
 
       <div className="hero__content">
-        <p className="hero__badge">{business.badge}</p>
         <h1 id="hero-title" className="hero__title">
           SERVIMOTO <span>MOLINA</span>
         </h1>
