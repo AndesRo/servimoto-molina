@@ -4,11 +4,11 @@ export const business = {
   name: 'SERVIMOTO MOLINA',
   shortName: 'Servimoto Molina',
   tagline: 'TU MOTO EN BUENAS MANOS',
-  badge: 'Servicio especializado en motocicletas',
+  badge: '',
   description:
     'Taller de reparación, mantención, repuestos y soluciones integrales para tu motocicleta.',
   descriptionExtra:
-    'Atención cercana y soluciones para los motociclistas de Molina y sus alrededores.',
+    '',
   address: {
     street: 'Quechereguas 2356',
     city: 'Molina',
