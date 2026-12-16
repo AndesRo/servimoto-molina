@@ -6,7 +6,7 @@ export default function Logo({ variant = 'dark', className = '' }) {
   return (
     <img
       className={`logo ${className}`}
-      src={dark ? '/images/logo 2.png' : '/images/logo-servimoto.png'}
+      src={dark ? '/images/logo 5.png' : '/images/logo 5.png'}
       alt="SERVIMOTO MOLINA"
       width="620"
       height="620"
