@@ -1,0 +1,24 @@
+/* Textura de fibra de carbono SOLO en la sección "Todas las marcas".
+   Archivo independiente: no modifica Hero.jsx, Navbar.jsx ni App.css.
+   Para quitarla, borra este archivo y su import en main.jsx.
+   Se importa DESPUÉS de App.css para que prevalezca sobre fondos anteriores. */
+.brands {
+    background:
+        linear-gradient(27deg, #0f0f0f 5px, transparent 5px) 0 5px,
+        linear-gradient(207deg, #0f0f0f 5px, transparent 5px) 10px 0,
+        linear-gradient(27deg, #1d1d1d 5px, transparent 5px) 0 10px,
+        linear-gradient(207deg, #1d1d1d 5px, transparent 5px) 10px 5px,
+        linear-gradient(90deg, #141414 10px, transparent 10px),
+        linear-gradient(#171717 25%, #121212 25%, #121212 50%, transparent 50%, transparent 75%, #1f1f1f 75%, #1f1f1f);
+    background-color: #0e0e0e;
+    background-size: 20px 20px;
+}
+
+/* Las demás secciones oscuras quedan con su fondo liso (se anula la trama tenue anterior de App.css). */
+.services,
+.gallery,
+.bike,
+.faq,
+.footer {
+    background-image: none;
+}
