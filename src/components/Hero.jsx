@@ -22,7 +22,7 @@ export default function Hero() {
             poster="/images/hero-poster.webp"
             tabIndex={-1}
           >
-            <source src="/videos/moto-loop.mp4" type="video/mp4" />
+            <source src="/videos/video 7.mp4" type="video/mp4" />
             <source src="/videos/hero-loop.webm" type="video/webm" />
           </video>
         )}
