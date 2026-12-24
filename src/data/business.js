@@ -10,7 +10,7 @@ export const business = {
   descriptionExtra:
     '',
   address: {
-    street: 'Quechereguas 2356',
+    street: 'Quechereguas 2353',
     city: 'Molina',
     region: 'Región del Maule',
     country: 'Chile',
@@ -24,8 +24,8 @@ export const business = {
   },
   email: 'Servimotomolina@gmail.com',
   hours: [
-    { days: 'Lunes a viernes', time: '09:30 a 19:00', closed: false },
-    { days: 'Sábado', time: '09:30 a 14:30', closed: false },
+    { days: 'Lunes a viernes', time: '09:00 a 19:00', closed: false },
+    { days: 'Sábado', time: '09:00 a 14:30', closed: false },
     { days: 'Domingo', time: 'Cerrado', closed: true },
   ],
   // Enlaces sociales configurables: si la URL queda vacía, el icono NO se muestra.
@@ -48,12 +48,12 @@ export const business = {
 export const TIMEZONE = 'America/Santiago'
 export const schedule = {
   0: null,
-  1: ['09:30', '19:00'],
-  2: ['09:30', '19:00'],
-  3: ['09:30', '19:00'],
-  4: ['09:30', '19:00'],
-  5: ['09:30', '19:00'],
-  6: ['09:30', '14:30'],
+  1: ['09:00', '19:00'],
+  2: ['09:00', '19:00'],
+  3: ['09:00', '19:00'],
+  4: ['09:00', '19:00'],
+  5: ['09:00', '19:00'],
+  6: ['09:00', '14:30'],
 }
 
 export const fullAddress = `${business.address.street}, ${business.address.city}, ${business.address.region}, ${business.address.country}`
