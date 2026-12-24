@@ -3,18 +3,18 @@
 // Edita aquí los datos del negocio, horarios y redes sociales.
 // ============================================================
 
-export const SITE_URL = 'https://servimoto-molina.pages.dev' // Ej.: 'https://servimotomolina.cl' (úsalo al conectar el dominio propio)
+export const SITE_URL = 'https://servimotomolina.cl' // Ej.: 'https://servimotomolina.cl' (úsalo al conectar el dominio propio)
 
 export const business = {
   name: 'SERVIMOTO MOLINA',
   shortName: 'Servimoto Molina',
-  address: 'Quechereguas 2356, Molina, Región del Maule, Chile',
+  address: 'Quechereguas 2353, Molina, Región del Maule, Chile',
   whatsappNumber: '56988772902',
   whatsappDisplay: '+56 9 8877 2902',
   email: 'Servimotomolina@gmail.com',
   schedule: [
-    { days: 'Lunes a viernes', hours: '09:30 – 19:00' },
-    { days: 'Sábado', hours: '09:30 – 14:30' },
+    { days: 'Lunes a viernes', hours: '09:00 – 19:00' },
+    { days: 'Sábado', hours: '09:00 – 14:30' },
     { days: 'Domingo', hours: 'Cerrado' },
   ],
 }
