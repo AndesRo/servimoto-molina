@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { business } from './src/data/business.js'
+import { business, mapsUrl } from './src/data/business.js'
 import { faq } from './src/data/faq.js'
 
 // Genera el JSON-LD (Schema.org) a partir de src/data/business.js, así los datos nunca se desincronizan.
@@ -12,13 +12,29 @@ function schemaPlugin() {
       const sameAs = Object.values(business.social).filter(Boolean)
       const schema = {
         '@context': 'https://schema.org',
-        '@type': 'AutoRepair',
+        '@type': ['AutoRepair', 'AutoPartsStore'],
         '@id': `${SITE}/#negocio`,
         url: `${SITE}/`,
         image: `${SITE}/images/og-image.jpg`,
         name: business.name,
         description:
           'Taller de motocicletas en Molina, Región del Maule. Reparación, mantención, repuestos, accesorios y diagnóstico de fallas eléctricas.',
+        hasMap: mapsUrl,
+        areaServed: { '@type': 'City', name: 'Molina, Región del Maule, Chile' },
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer service',
+          telephone: business.whatsapp.tel,
+          email: business.email,
+          availableLanguage: 'es',
+        },
+        makesOffer: [
+          'Reparación de motocicletas',
+          'Mantención de motocicletas',
+          'Venta de repuestos para motocicletas',
+          'Venta de accesorios para motocicletas',
+          'Diagnóstico de fallas eléctricas',
+        ].map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
         telephone: business.whatsapp.tel,
         email: business.email,
         address: {
@@ -32,7 +48,7 @@ function schemaPlugin() {
           {
             '@type': 'OpeningHoursSpecification',
             dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-            opens: '09:30',
+            opens: '09:00',
             closes: '19:00',
           },
           {
