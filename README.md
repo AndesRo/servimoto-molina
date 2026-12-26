@@ -22,5 +22,5 @@ npm run preview   # prueba local de producción
 1. Sube el proyecto a GitHub.
 2. Cloudflare → Workers & Pages → Create → Pages → Connect to Git.
 3. Framework preset: **Vite** · Build command: `npm run build` · Build output directory: `dist`.
-4. Dominio propio (ej. servimotomolina.cl): Pages → Custom domains → Set up a custom domain.
-5. Tras publicar, cambia `og:image` en `index.html` a la URL absoluta (https://TU-DOMINIO/images/og-image.jpg).
+4. Dominio oficial: servimotomolina.cl: Pages → Custom domains → Set up a custom domain.
+5. El dominio oficial (https://servimotomolina.cl) ya está en `index.html` (canonical, og:url, og:image), `public/sitemap.xml`, `public/robots.txt` y `vite.config.js` (Schema.org). Si algún día cambia, reemplázalo en esos 4 archivos.

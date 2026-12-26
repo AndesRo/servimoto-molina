@@ -8,10 +8,14 @@ function schemaPlugin() {
   return {
     name: 'inject-schema-org',
     transformIndexHtml(html) {
+      const SITE = 'https://servimotomolina.cl'
       const sameAs = Object.values(business.social).filter(Boolean)
       const schema = {
         '@context': 'https://schema.org',
         '@type': 'AutoRepair',
+        '@id': `${SITE}/#negocio`,
+        url: `${SITE}/`,
+        image: `${SITE}/images/og-image.jpg`,
         name: business.name,
         description:
           'Taller de motocicletas en Molina, Región del Maule. Reparación, mantención, repuestos, accesorios y diagnóstico de fallas eléctricas.',
@@ -34,7 +38,7 @@ function schemaPlugin() {
           {
             '@type': 'OpeningHoursSpecification',
             dayOfWeek: 'Saturday',
-            opens: '09:30',
+            opens: '09:00',
             closes: '14:30',
           },
         ],
