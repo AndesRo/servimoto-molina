@@ -6,9 +6,9 @@ export const business = {
   tagline: 'TU MOTO EN BUENAS MANOS',
   badge: '',
   description:
-    'Taller de reparación, mantención, repuestos y soluciones integrales para tu motocicleta.',
+    'Taller de motos en Molina especializado en reparación y mantención de motocicletas, venta de repuestos, accesorios y diagnóstico de fallas eléctricas.',
   descriptionExtra:
-    '',
+    'Visítanos en Quechereguas 2353, Molina, Región del Maule.',
   address: {
     street: 'Quechereguas 2353',
     city: 'Molina',
@@ -30,7 +30,7 @@ export const business = {
   ],
   // Enlaces sociales configurables: si la URL queda vacía, el icono NO se muestra.
   social: {
-    instagram: '',
+    instagram: 'https://www.instagram.com/servimoto.molina/',
     facebook: '',
   },
   messages: {

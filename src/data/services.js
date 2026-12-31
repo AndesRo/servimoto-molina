@@ -1,3 +1,4 @@
+
 import { Wrench, Settings, Cog, ShoppingBag, Zap } from 'lucide-react'
 import { business } from './business'
 
@@ -6,7 +7,8 @@ export const services = [
     id: 'reparacion',
     number: '01',
     title: 'Reparación de motocicletas',
-    description: 'Soluciones para problemas mecánicos y reparaciones de motocicletas.',
+    description:
+      'Reparación de problemas mecánicos y revisión de motocicletas para ayudarte a recuperar su buen funcionamiento.',
     message: business.messages.repair,
     icon: Wrench,
     image: '/images/rep.png',
@@ -17,7 +19,7 @@ export const services = [
     number: '02',
     title: 'Mantención de motocicletas',
     description:
-      'Servicios de mantenimiento para ayudar a conservar tu motocicleta en buenas condiciones.',
+      'Mantención de motos para conservar sus componentes en buenas condiciones y contribuir a un funcionamiento seguro.',
     message: business.messages.maintenance,
     icon: Settings,
     image: '/images/mantencion.jpg',
@@ -26,9 +28,9 @@ export const services = [
   {
     id: 'repuestos',
     number: '03',
-    title: 'Venta de repuestos',
+    title: 'Repuestos para motocicletas',
     description:
-      'Repuestos para motocicletas. Consulta por disponibilidad directamente en nuestro local.',
+      'Venta de repuestos para motos. Consulta por disponibilidad y encuentra lo que necesitas directamente en nuestro local en Molina.',
     message: business.messages.parts,
     icon: Cog,
     image: '/images/repuestos.jpg',
@@ -37,8 +39,9 @@ export const services = [
   {
     id: 'accesorios',
     number: '04',
-    title: 'Venta de accesorios',
-    description: 'Accesorios y complementos para motociclistas.',
+    title: 'Accesorios para motociclistas',
+    description:
+      'Accesorios y complementos para motociclistas. Consulta por los productos disponibles en nuestro taller.',
     message: business.messages.accessories,
     icon: ShoppingBag,
     image: '/images/accesorios.jpg',
@@ -47,8 +50,9 @@ export const services = [
   {
     id: 'electrico',
     number: '05',
-    title: 'Diagnóstico de fallas eléctricas',
-    description: 'Revisión y detección de problemas eléctricos en motocicletas.',
+    title: 'Diagnóstico eléctrico de motocicletas',
+    description:
+      'Revisión y diagnóstico de fallas eléctricas en motos para identificar posibles problemas en sus sistemas eléctricos.',
     message: business.messages.electrical,
     icon: Zap,
     image: '/images/electricidad.jpg',
