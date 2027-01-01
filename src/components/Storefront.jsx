@@ -7,17 +7,20 @@ export default function Storefront() {
             <figure className="storefront__img">
                 <img
                     src="/images/fachada.jpeg"
-                    alt={`Fachada del local ${business.name} en ${business.address.street}, Molina, con el letrero negro y amarillo y el cartel de aceite, filtros, neumáticos, accesorios y servicios`}
+                    alt={`Fachada de ${business.shortName}, taller de motocicletas ubicado en ${business.address.street}, Molina`}
                     loading="lazy"
                     width="960"
                     height="708"
                 />
             </figure>
+
             <div className="storefront__text">
                 <p className="eyebrow">Así nos encuentras</p>
-                <h3 className="storefront__title">Busca el letrero</h3>
+                <h3 className="storefront__title">Visita nuestro taller en Molina</h3>
                 <p>
-                    Estamos en {fullAddress}. Reconócenos por el letrero de {business.name} en la fachada.
+                    Estamos en {fullAddress}. Busca el letrero de {business.name}
+                    y acércate para consultar por reparación, mantención,
+                    repuestos y accesorios para motocicletas.
                 </p>
                 <OpenStatus />
             </div>

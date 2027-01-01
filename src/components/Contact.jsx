@@ -19,7 +19,9 @@ export default function Contact() {
             VISÍTANOS O <span>ESCRÍBENOS</span>
           </h2>
           <p className="contact__lead">
-            Consulta por WhatsApp o correo electrónico, o visítanos en el taller.
+            ¿Buscas un taller de motos en Molina? Contáctanos para consultar
+            por reparación, mantención, repuestos, accesorios y diagnóstico
+            eléctrico de motocicletas. Visítanos en nuestro local.
           </p>
         </header>
 
